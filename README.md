@@ -28,6 +28,5 @@ Founder-turned engineer specializing in AI systems, machine learning, and scalab
 ---
 
 ### 📫 Connect with Me
-* **LinkedIn**: [LinkedIn Profile]([linkedin.com/in/tarun-kumar-jain6])
 * **Email**: [Email Contact](mailto:jaintarunkumar79@gmail.com)
 
