@@ -7,7 +7,6 @@ Founder-turned engineer specializing in AI systems, machine learning, and scalab
 ### 🚀 About Me
 * 🔭 Currently working on a **RL-Based Shooting Game** modeling adaptive player behavior.
 * 💼 Ex-Founder of **Wear Whatever** (scaled fashion-tech startup fulfilling 532+ orders).
-* 🎓 Pursuing B.Tech in Computer Science at **Vellore Institute of Technology, AP** (2023–2027).
 * 🧠 Core Focus: Deep Learning, NLP, Reinforcement Learning, and RAG Systems.
 
 ---
