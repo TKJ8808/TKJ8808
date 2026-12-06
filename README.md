@@ -28,10 +28,6 @@ Founder-turned engineer specializing in AI systems, machine learning, and scalab
 ---
 
 ### 📫 Connect with Me
-* **LinkedIn**: [LinkedIn Profile]([link removed])
+* **LinkedIn**: [LinkedIn Profile]([https://www.linkedin.com/in/tarun-kumar-jain6])
 * **Email**: [Email Contact](mailto:jaintarunkumar79@gmail.com)
 
-### 🎮 Play Against Me
-Click any open square below to make your move:
-
-[![Game Board](https://raw.githubusercontent.com/TKJ8808/TKJ8808/main/board.svg)](https://github.com/TKJ8808/TKJ8808/issues/new?title=move&body=Click+Submit+to+play)
